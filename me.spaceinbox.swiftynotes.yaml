@@ -128,7 +128,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/makoni/swifty-notes-gtk.git
-        commit: 236be0c03513cb6cd254cdf787bd21a837ae548c
+        commit: 85fc716ca3f8a2bc2c1262af4a068fcfd8158257
       # Regenerate with scripts/generate-flatpak-cargo-sources.py after
       # changing Sources/RaTeXBridge/Cargo.lock.
       - ratex-cargo-sources.json
@@ -145,7 +145,7 @@ modules:
         commit: 437611671145d47e6d9679761b8a5987766f4ae5
         dest: flatpak-deps/cmark
     build-commands:
-      - rm -f Package.resolved && SWIFTY_NOTES_USE_BUNDLED_SWIFTPM_DEPS=1 packaging/release/assemble-install-root.sh --license-subdir me.spaceinbox.swiftynotes --repo-slug makoni/swifty-notes-gtk --repo-ref 236be0c03513cb6cd254cdf787bd21a837ae548c --dest flatpak-app --prefix /app
+      - rm -f Package.resolved && SWIFTY_NOTES_USE_BUNDLED_SWIFTPM_DEPS=1 packaging/release/assemble-install-root.sh --license-subdir me.spaceinbox.swiftynotes --repo-slug makoni/swifty-notes-gtk --repo-ref 85fc716ca3f8a2bc2c1262af4a068fcfd8158257 --dest flatpak-app --prefix /app
       - cp -a flatpak-app/app/. /app/
       - install -Dm644 flatpak-deps/swift-adwaita/LICENSE.txt /app/share/licenses/me.spaceinbox.swiftynotes/swift-adwaita/LICENSE.txt
       - install -Dm644 flatpak-deps/swift-markdown/LICENSE.txt /app/share/licenses/me.spaceinbox.swiftynotes/swift-markdown/LICENSE.txt
